@@ -117,7 +117,7 @@ Python (Google Colab) · `pandas` · `numpy` · `matplotlib` · `seaborn` · `pi
 <div align="center">
 
 **Team:** Any Das · Mahnoor Fatima · Aarohi Mistry · Summan Gul
+
 Data Science Lab — CDLM Data Science, Università degli Studi di Milano-Bicocca · A.Y. 2024/2025
-Professors: M. Fattore, S. Gerli
 
 </div>
